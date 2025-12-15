@@ -1,0 +1,7 @@
+Lib/ 
+Include/ 
+Scripts/ 
+share/ 
+__pycache__/ 
+.ipynb_checkpoints/ 
+*.mp4 
